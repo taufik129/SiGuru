@@ -1,0 +1,6 @@
+{
+  "name": "SiGuru Terpadu — Administrasi Guru & Wali Kelas",
+  "description": "Platform administrasi guru terpadu Kurikulum Merdeka dan Pembelajaran Mendalam untuk perencanaan pembelajaran, jurnal kelas, penilaian hasil belajar, rapor, dan administrasi wali kelas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
